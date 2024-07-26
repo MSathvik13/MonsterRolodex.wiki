@@ -6,4 +6,4 @@ You can download public, src folders along with package.json, there's yarn.lock 
 
 As you search for a monster's name the search results will be filtered.
 
-https://github.com/MSathvik13/MonsterRolodex/blob/main/monster-rolodex2.png
+![Another page to display filtered monsters](https://github.com/MSathvik13/MonsterRolodex/blob/main/monster-rolodex2.png)
